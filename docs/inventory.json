@@ -2,7 +2,7 @@
   "checkedAt": "2026-12-22T14:11:04+08:00",
   "reviewCheckedAt": "2026-10-27",
   "source": "https://registration.experientevent.com/ShowAGU261/Flow/SHOW/EmbeddedWidget/RoomBrowse#!/registrant//RoomBrowse/",
-  "monitor": "partial",
+  "monitor": "failed",
   "hotels": [
     {
       "id": "43",
@@ -2019,13 +2019,13 @@
       ]
     }
   ],
-  "lastAttemptAt": "2026-12-22T14:50:01+08:00",
+  "lastAttemptAt": "2026-12-22T15:00:02+08:00",
   "lastSuccessAt": "2026-12-22T14:50:58+08:00",
-  "checkedHotels": 31,
+  "checkedHotels": 0,
   "schedule": "每 10 分钟（香港时间）",
   "runner": "HQLX69 后台任务；网页只展示已发布结果",
   "scheduleValidation": "2026-12-22T14:12:07+08:00",
-  "coverageNote": "本轮实际成功核验 31/44 家；官方未勾选 Include Sold Out 名单含 44 家。失败酒店保留旧记录与旧核验时间：Parc 55 San Francisco, San Francisco Marriott Marquis, San Francisco Marriott Union Square, The Stanford Court Hotel, Staypineapple San Francisco, The Barnes San Francisco, The Clancy, Autograph Collection, The Clift Royal Sonesta Hotel, The Marker San Francisco, Timbri Hotel San Francisco, W San Francisco, Westin St. Francis Hotel, Yotel San Francisco。",
+  "coverageNote": "本轮采集失败，旧房态与酒店核验时间未变更。",
   "officialListedIds": [
     "1",
     "2",
